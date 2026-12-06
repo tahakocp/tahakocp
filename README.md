@@ -1,9 +1,10 @@
 ### Hi, I'm Taha
 
-I build small, tested tools: a webcam eye-gaze keyboard, a robot policy you can read in an evening, pool robot navigation, a braille display controller, crash diagnostics for microcontrollers, a finder for code that an API change breaks, checks for robots and FPGAs, and things you can print. Each repo tries to do one job, says what was measured, and says what was not.
+I build small, tested tools: a tariff code checker that cites CBP rulings, a webcam eye-gaze keyboard, a robot policy you can read in an evening, pool robot navigation, a braille display controller, crash diagnostics for microcontrollers, a finder for code that an API change breaks, checks for robots and FPGAs, and things you can print. Each repo tries to do one job, says what was measured, and says what was not.
 
 | project | what it does |
 |---|---|
+| [htscite](https://github.com/tahakocp/htscite) | Check an HTS code against the CBP rulings that already classified goods like yours. 25k CROSS rulings, offline, every answer cited; 90% right at 6 digits on 2025 rulings when the precedent agrees. Python, [browser demo](https://tahakocp.github.io/htscite/). |
 | [exparte](https://github.com/tahakocp/exparte) | Medicaid renewals and the 2027 work requirement, decided from data the agency already has. Every step quotes the exact 42 CFR 435 sentence, checked against pinned official text. TypeScript, [browser demo](https://tahakocp.github.io/exparte/). |
 | [callshift](https://github.com/tahakocp/callshift) | An API changed: find the lines in your code that break and apply the renames that are safe. Diffs OpenAPI specs, scans a dozen-plus languages, CLI, GitHub Action and [browser demo](https://tahakocp.github.io/callshift/). 44/44 correct on 115 real files. |
 | [lookspeak](https://github.com/tahakocp/lookspeak) | Type and speak with your eyes, one switch or a long blink, using any webcam, in the browser. Optional on-device language model, seven languages, nothing leaves the device. |
