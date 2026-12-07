@@ -4,6 +4,7 @@ I build small, tested tools: a tariff code checker that cites CBP rulings, a web
 
 | project | what it does |
 |---|---|
+| [dgakit](https://github.com/tahakocp/dgakit) | Transformer oil gas analysis: Duval triangles and pentagons, IEC 60599 and Rogers ratios, IEEE C57.104-2019 status. Scored on 116 inspected IEC TC10 faults (Triangle 1 right on 87.9%). Rust, [browser demo](https://tahakocp.github.io/dgakit/). |
 | [htscite](https://github.com/tahakocp/htscite) | Check an HTS code against the CBP rulings that already classified goods like yours. 25k CROSS rulings, offline, every answer cited; 90% right at 6 digits on 2025 rulings when the precedent agrees. Python, [browser demo](https://tahakocp.github.io/htscite/). |
 | [exparte](https://github.com/tahakocp/exparte) | Medicaid renewals and the 2027 work requirement, decided from data the agency already has. Every step quotes the exact 42 CFR 435 sentence, checked against pinned official text. TypeScript, [browser demo](https://tahakocp.github.io/exparte/). |
 | [callshift](https://github.com/tahakocp/callshift) | An API changed: find the lines in your code that break and apply the renames that are safe. Diffs OpenAPI specs, scans a dozen-plus languages, CLI, GitHub Action and [browser demo](https://tahakocp.github.io/callshift/). 44/44 correct on 115 real files. |
