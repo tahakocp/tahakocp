@@ -1,9 +1,10 @@
 ### Hi, I'm Taha
 
-I build small, tested tools: a tariff code checker that cites CBP rulings, a webcam eye-gaze keyboard, a robot policy you can read in an evening, pool robot navigation, a braille display controller, crash diagnostics for microcontrollers, a finder for code that an API change breaks, checks for robots and FPGAs, and things you can print. Each repo tries to do one job, says what was measured, and says what was not.
+I build small, tested tools: a satellite close-approach screener, a tariff code checker that cites CBP rulings, a webcam eye-gaze keyboard, a robot policy you can read in an evening, pool robot navigation, a braille display controller, crash diagnostics for microcontrollers, a finder for code that an API change breaks, checks for robots and FPGAs, and things you can print. Each repo tries to do one job, says what was measured, and says what was not.
 
 | project | what it does |
 |---|---|
+| [nearmiss](https://github.com/tahakocp/nearmiss) | Screens every tracked satellite against every other one for close approaches: 17,662 objects over 7 days in 108 s, or Starlink in a browser tab. Agrees with CelesTrak SOCRATES on 98.5% of events computed from the same elements; brute-force checked. Go, [browser demo](https://tahakocp.github.io/nearmiss/). |
 | [dgakit](https://github.com/tahakocp/dgakit) | Transformer oil gas analysis: Duval triangles and pentagons, IEC 60599 and Rogers ratios, IEEE C57.104-2019 status. Scored on 116 inspected IEC TC10 faults (Triangle 1 right on 87.9%). Rust, [browser demo](https://tahakocp.github.io/dgakit/). |
 | [htscite](https://github.com/tahakocp/htscite) | Check an HTS code against the CBP rulings that already classified goods like yours. 25k CROSS rulings, offline, every answer cited; 90% right at 6 digits on 2025 rulings when the precedent agrees. Python, [browser demo](https://tahakocp.github.io/htscite/). |
 | [exparte](https://github.com/tahakocp/exparte) | Medicaid renewals and the 2027 work requirement, decided from data the agency already has. Every step quotes the exact 42 CFR 435 sentence, checked against pinned official text. TypeScript, [browser demo](https://tahakocp.github.io/exparte/). |
