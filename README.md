@@ -19,7 +19,7 @@ I build small, tested tools: a firmware size diff that says which reference pull
 | [poolnav](https://github.com/tahakocp/poolnav) | Coverage navigation for a pool cleaning robot that only has a gyro and motor current. no_std Rust, 4 KB on an RP2040, simulator and browser demo. |
 | [lifecited](https://github.com/tahakocp/lifecited) | Practical life guide in plain English, every claim quoted from WHO, NHS, CDC, Cochrane or a regulator. |
 | [lastwords](https://github.com/tahakocp/lastwords) | The last log lines and the fault that killed your Cortex-M or RV32 core, still in RAM after the reset. TrustZone-aware on ARMv8-M (Secure handler, Non-secure faults, SecureFault). Crash loops collapse into 17-byte repeats. Two C files, a `no_std` Rust crate over the same code (export bytes checked against C), and a [browser symbolizer](https://tahakocp.github.io/lastwords/) (ELF + export in, function and line out, nothing uploaded). |
-| [urdflint](https://github.com/tahakocp/urdflint) | Catches broken URDF robot descriptions before your simulator does, including inertias that cannot fit the link's shape. One Rust binary. |
+| [urdflint](https://github.com/tahakocp/urdflint) | Catches broken URDF robot descriptions before your simulator does, including inertias that cannot fit the link's shape or its STL, OBJ or COLLADA mesh. One Rust binary. |
 | [hollowstar](https://github.com/tahakocp/hollowstar) | Tells whether a GitHub repo's stars were earned or bought, from public data only. |
 | [tinyraster](https://github.com/tahakocp/tinyraster) | Triangle rasterizer in SystemVerilog, pixel-exact against a C model. |
 | [planet17](https://github.com/tahakocp/planet17) | Parametric 3D-printable planetary gearbox for NEMA 17 steppers, with collision checks in CI. |
