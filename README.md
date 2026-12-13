@@ -1,6 +1,6 @@
 ### Hi, I'm Taha
 
-I build small, tested tools: a zoning plan checker that cites the code, a satellite close-approach screener, a tariff code checker that cites CBP rulings, a webcam eye-gaze keyboard, a robot policy you can read in an evening, pool robot navigation, a braille display controller, crash diagnostics for microcontrollers, a finder for code that an API change breaks, checks for robots and FPGAs, and things you can print. Each repo tries to do one job, says what was measured, and says what was not.
+I build small, tested tools: a map of where seawater can cool a data center, a zoning plan checker that cites the code, a satellite close-approach screener, a tariff code checker that cites CBP rulings, a webcam eye-gaze keyboard, a robot policy you can read in an evening, pool robot navigation, a braille display controller, crash diagnostics for microcontrollers, a finder for code that an API change breaks, checks for robots and FPGAs, and things you can print. Each repo tries to do one job, says what was measured, and says what was not.
 
 | project | what it does |
 |---|---|
